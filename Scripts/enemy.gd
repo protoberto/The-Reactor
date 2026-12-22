@@ -43,7 +43,7 @@ func _ready() -> void:
 		$Sprite3D.texture = load("res://trenchbroom/textures/gremlin.png")
 		$Sprite3D.position.y = 3.1
 		$Sprite3D.scale = Vector3(2.0, 2.0, 2.0)
-		$Steps.stream = load("res://Sfx/dragon-studio-witch-laugh-401713.mp3")
+		$Steps.stream = load("res://Sfx/bark.mp3")
 		_on_move()
 	$Steps.play()
 
